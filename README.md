@@ -62,6 +62,7 @@
 | [1266-minimum-time-visiting-all-points](https://github.com/tanmayup/LeetCode-Python-Solutions/tree/master/1266-minimum-time-visiting-all-points) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/tanmayup/LeetCode-Python-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1672-richest-customer-wealth](https://github.com/tanmayup/LeetCode-Python-Solutions/tree/master/1672-richest-customer-wealth) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/tanmayup/LeetCode-Python-Solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/tanmayup/LeetCode-Python-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/tanmayup/LeetCode-Python-Solutions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/tanmayup/LeetCode-Python-Solutions/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
